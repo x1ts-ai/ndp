@@ -192,6 +192,10 @@ h2 {
     align-items: center;
     justify-content: center;
 }
+.badge-wrapper img { 
+    height: 96px; 
+    width: auto; 
+}
 
 /* Fix: Force the image to use its exact native pixel resolution */
 .badge-wrapper img { 
